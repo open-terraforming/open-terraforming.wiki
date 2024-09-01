@@ -13,4 +13,4 @@
 
 ## Changing configuration
 
-Server configuration is located at `server/.env` but that's a commited file, you should instead create a new `server/.env.local` file and do your changes there.
+Server configuration is located at `server/.env` but that's a commited file with default development settings, you should instead create a new `server/.env.local` file and do your changes there.
