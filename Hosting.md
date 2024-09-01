@@ -1,3 +1,5 @@
+# Docker
+
 Easiest way to host Open Terraforming is using Docker. The project provides images through DockerHub or Github:
 
  - https://hub.docker.com/r/openterraforming/open-terraforming
@@ -35,3 +37,7 @@ docker run -d \
   --restart unless-stopped \
   openterraforming/open-terraforming
 ```
+
+# Non docker setup
+
+_TODO_
