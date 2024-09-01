@@ -5,7 +5,7 @@ Easiest way to host Open Terraforming is using Docker. The project provides imag
 
 ## Docker compose
 
-```
+```yaml
 services:
   open_terraforming:
     image: openterraforming/open-terraforming
@@ -21,3 +21,17 @@ volumes:
 ```
 
 Data volume is used to store ongoing games data, it should be persistent or you players can lose their data.
+
+## Docker
+```sh
+# Persitent volume
+docker volume create open_terraforming_data
+
+# Run OT
+docker run -d \
+  --name open_terraforming \
+  -p 8000:80 \
+  -v open_terraforming_data:/data \
+  --restart unless-stopped \
+  openterraforming/open-terraforming
+```
