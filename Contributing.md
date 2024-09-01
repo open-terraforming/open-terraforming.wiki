@@ -14,3 +14,9 @@
 ## Changing configuration
 
 Server configuration is located at `server/.env` but that's a commited file with default development settings, you should instead create a new `server/.env.local` file and do your changes there, that file is loaded before `.env` and is ignored by git.
+
+## Coding style
+
+All projects have ESLint setup so you should use ESlint plugin for whatever IDE/Editor you're using. Do not use Prettier extensions, Prettier is intergated into ESLint.
+
+If you're in doubt, try to take inspiration from existing files, whatever is most common will be accepted in PR. Basic checks are hopefully implemented in the ESLint config.
